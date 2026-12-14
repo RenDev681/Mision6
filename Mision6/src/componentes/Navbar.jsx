@@ -41,7 +41,7 @@ export default function Navbar() {
         </Link>
 
         <button onClick={modoOscuro}>
-          Modo oscuro
+          Modo
         </button>
       </div>
     </nav>
