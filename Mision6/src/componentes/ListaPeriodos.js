@@ -45,7 +45,7 @@ export default function ListaPeriodos() {
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-8">
       {periodos.map((item) => (
         <Link
-          href={`/periodos/${item.slug}`}
+          href={`/periodos/${item.period}`}
           key={item.id}
           className="rounded-xl overflow-hidden shadow-lg hover:scale-105 transition"
         >

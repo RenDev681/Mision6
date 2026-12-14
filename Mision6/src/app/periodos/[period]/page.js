@@ -2,8 +2,8 @@ import { getPeriodo } from "../../../lib/periodos";
 import { notFound } from "next/navigation";
 
 export default async function PeriodoDetalle({ params }) {
-  const { slug } = await params;
-  const periodo = await getPeriodo(slug);
+  const { period } = await params;
+  const periodo = await getPeriodo(period);
 
   if (!periodo) {
     notFound();
@@ -22,7 +22,7 @@ export default async function PeriodoDetalle({ params }) {
       <img
         src={`/Periods/${periodo.image}`}
         alt={periodo.period}
-        className="w-full max-w-3xl rounded-xl mb-6"
+        className="w-full max-w-100 rounded-xl mb-6"
       />
 
       <p>{periodo.description}</p>
